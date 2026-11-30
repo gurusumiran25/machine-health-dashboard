@@ -1,4 +1,4 @@
-# Machine Health Breakdown Dashboard
+# Machine-health-dashboard
 
 A Tableau dashboard for exploring machine breakdown patterns across production sites.
 
