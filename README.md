@@ -1,33 +1,22 @@
-# *Unhealthy Machines Breakdown - Real-Time Data Analytics Project*  
+# Machine Health Breakdown Dashboard
 
-## *Project Overview*  
-This project is a *real-time data analytics* initiative designed to monitor and analyze the breakdown of unhealthy machines across multiple production sites. By leveraging Tableau, the dashboard provides *actionable insights* to optimize predictive maintenance strategies, reduce downtime, and improve operational efficiency.  
+A Tableau dashboard for exploring machine breakdown patterns across production sites.
 
-This type of data analytics solution is widely used in *consulting firms like Deloitte* to assist manufacturing clients in *root cause analysis, operational efficiency enhancement, and predictive maintenance planning*.  
+## Open the dashboard
 
-## *Key Insights & Business Impact*  
-✔ *Identifies high-failure zones* to allocate maintenance resources efficiently.  
-✔ *Reduces downtime costs* by detecting failure trends early.  
-✔ *Enables data-driven decisions* for proactive machine health management.  
-✔ *Supports KPI tracking* to assess maintenance effectiveness across different sites.  
+[View the interactive Tableau dashboard](https://public.tableau.com/views/Dashboard_17399870846130/Dashboard1?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-## *Live Interactive Dashboard*  
-🔗 *[View the Tableau Dashboard](https://public.tableau.com/views/Dashboard_17399870846130/Dashboard1?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)*  
+## Questions explored
 
-## *Data & Methodology*  
-- *Data Source*: Real-time machine health monitoring logs collected from production sites.  
-- *Processing Tools*: Tableau Public for visualization, data cleaning using Excel.  
-- *Analysis Focus*: Failure rate distribution, predictive maintenance trends, and site-specific breakdown patterns.  
+- Where are breakdowns concentrated across sites?
+- Which machine health patterns may warrant further review?
+- How can teams compare site-level breakdown indicators?
 
-## *Technology Used*  
-🔹 *Tableau Public* – Data visualization and reporting.  
-🔹 *Excel* – Data preparation and cleaning.  
-🔹 *GitHub* – Version control and documentation.  
+## Tools
 
-## *Real-World Application (Deloitte-Style Use Case)*  
-This project aligns with *real-world data analytics consulting work* performed by firms like *Deloitte, where analytics teams help clients in **predictive maintenance and operational efficiency improvements*.  
+- Tableau Public for interactive visualization
+- Excel for data preparation
 
-- *Industry Application*: Manufacturing, Supply Chain, Asset Management  
-- *Use Case: Clients utilize similar dashboards to **minimize downtime, improve machine reliability, and enhance decision-making with real-time insights.*  
+## Data and interpretation
 
----
+The workbook and underlying dataset are not included in this repository. Add the dataset source, reporting period, field definitions, and refresh cadence so viewers can reproduce the analysis. The dashboard presents patterns for exploration; it does not establish predictive performance or measured downtime savings.
